@@ -1,16 +1,20 @@
-## Hi there 👋
+# Hello there, I'm EricCollinsIK58 🍕
 
-<!--
-**EricCollinsIK58/EricCollinsIK58** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Self-taught programmer. Making bits behave.
 
-Here are some ideas to get you started:
+> Morning! I'm a programmer who enjoys puzzles. Coding in TypeScript & Node.js. 🍵
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 💬 Ask me about CLI design
+- 🔭 Currently building a tool that scratches my own itch
+- 📍 Based in Cambridge, United Kingdom
+- 🌱 Learning Slovak and Finnish
+- 🔨 Building a Rust rewrite of something
+- 🧪 Exploring CSS
+- 📚 Learning SQL and Ruby
+- Learning Portuguese & Hungarian
+- `Bash`
+- `TypeScript, React & Node.js`
+- `Rust & Linux`
+- `Python & Flask`
+- `Dart`
+- `C++ & Python`
